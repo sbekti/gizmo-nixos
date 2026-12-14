@@ -81,7 +81,6 @@
 
       packages.${system} = localPackages // {
         rescue-collector-image = rescueBaseImage;
-        rescue-collector-base-image = rescueBaseImage;
         homeassistant-kiosk-image = mkGizmoImage {
           modules = [ ./nixos/homeassistant-kiosk.nix ];
         };
